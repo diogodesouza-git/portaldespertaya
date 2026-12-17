@@ -1,4 +1,4 @@
-.container{
+nav .container{
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -38,13 +38,7 @@ nav::after{
   border-radius: 50%;
 }
 
-h1{
-  font-family:var(--font-headings);
-  font-weight: bold;
-  font-size: 32px;
-}
-
-ul{
+nav ul{
   justify-content: space-between;
   text-transform: uppercase;
   align-items: center;
