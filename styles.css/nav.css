@@ -56,3 +56,32 @@ a{
 a:hover{
   color: var(--gold-color);
 }
+
+.dropdown{
+  position: relative;
+}
+
+.submenu{
+  display:none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color:var(--bg-cards);
+  border-color: 1px solid var(--gold-color);
+  border-radius: 12px;
+  padding: 12px;
+  min-width: 350px;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 20;
+  
+}
+
+nav li:hover .submenu{
+  display: flex;
+  flex-direction: column;
+}
+
+li{
+  scroll-margin-top: 100px;
+}

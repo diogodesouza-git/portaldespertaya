@@ -1,9 +1,7 @@
 header{
   background-color: var(--bg-cards);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 24px;
+  padding-block: 24px;
+
 }
 
 .header{
@@ -13,17 +11,18 @@ header{
 }
 
 header .container {
+  width: 1200px;
   padding-block: 48px;
   display: flex;
   align-items: center;
-  /* justify-content: space-between; */
+  justify-content: space-between;
   gap: 40px;
 }
 
 .profile-pic img{
-  width: 150px;
+  width: 200px;
   height: 200px;
-  border-radius: 24px;
+  border-radius: 50%;
   border: 1px solid var(--gold-color);
   object-fit: cover;
   box-sizing: content-box;
@@ -31,16 +30,14 @@ header .container {
 }
 
 .about{
-  max-width: 600px;
-}
-
-header p{
-  width: 600px;
-  font-size: 14px;
+  max-width: 65%;
+  font-family: var(--text-secondary-size);
 }
 
 header ul{
   display: flex;
+  text-align: right;
+  align-items: flex-end;
   flex-wrap: wrap;
   flex-direction: column;
   gap: 12px;

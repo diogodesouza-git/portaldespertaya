@@ -17,13 +17,15 @@
   height: 300px;
   border-radius: 32px;
   border: 1px solid var(--gold-color);
+  margin-top: 20px;
   box-sizing: content-box;
   object-fit: cover;
 }
 
 #portal-heyoka .container{
   display: flex;
-  align-items: center;
+  align-items: flex-start;
+  margin-top: 20px;
   gap: 40px;
 }
 
@@ -31,6 +33,43 @@
   padding-block: 64px;
 }
 
-main a:hover{
-  
+#desenv-humano{
+  background-color: var(--bg-main-color);
+  padding-block: 64px;
+}
+
+#section-intro{
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.section-image img{
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 32px;
+  border: 1px solid var(--gold-color);  
+  margin-top: 20px;
+}
+
+#livros{
+  padding-block: 64px;
+}
+
+#livros li{
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  background-color:var(bg-cards);
+  padding: 32px;
+  border-radius: 24px;
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+#livros img {
+  width: 260px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--gold-color);
 }
