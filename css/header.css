@@ -1,0 +1,74 @@
+/* ===== Apresentação (topo da página inicial) ===== */
+
+.hero {
+  background: linear-gradient(180deg, var(--bg-cards), var(--bg-cards-soft));
+  padding-block: clamp(48px, 7vw, 88px);
+}
+
+.hero .container {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: clamp(28px, 5vw, 64px);
+}
+
+.profile-pic {
+  position: relative;
+  width: clamp(160px, 22vw, 240px);
+  aspect-ratio: 1;
+  padding: 4px;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, #ef4444, #f59e0b, #10b981, #38bdf8, #8b5cf6, #ef4444);
+  animation: halo 14s linear infinite;
+}
+
+.profile-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--bg-cards);
+  animation: halo 14s linear infinite reverse;
+}
+
+@keyframes halo {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.hero h1 {
+  margin-bottom: 20px;
+}
+
+.hero .about {
+  max-width: 68ch;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.facts li {
+  padding: 5px 16px;
+  border: 1px solid var(--gold-border);
+  border-radius: 100px;
+  font-size: 14px;
+  color: var(--gold-light);
+}
+
+@media (max-width: 760px) {
+  .hero .container {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .facts,
+  .hero .actions {
+    justify-content: center;
+  }
+}

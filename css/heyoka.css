@@ -1,0 +1,166 @@
+/* ===== Página Caminhos de Heyoka ===== */
+
+/* ----- Topo com a imagem ao fundo ----- */
+
+.heyoka-hero {
+  position: relative;
+  padding-block: clamp(72px, 12vw, 150px);
+  background:
+    linear-gradient(90deg, rgba(9, 13, 22, 0.96) 0%, rgba(9, 13, 22, 0.8) 45%, rgba(9, 13, 22, 0.35) 100%),
+    url(../assets/web/heyoka.jpg) center right / cover no-repeat;
+}
+
+.heyoka-hero .lead {
+  max-width: 34ch;
+  margin-top: 56px;
+}
+
+/* Título com reflexo invertido: o "avesso" do Heyoka */
+.mirror-title {
+  position: relative;
+  display: block;
+  width: fit-content;
+  font-size: clamp(32px, 6vw, 64px);
+}
+
+.mirror-title::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  transform: scaleY(-1);
+  margin-top: -0.22em;
+  opacity: 0.35;
+  -webkit-mask-image: linear-gradient(to top, #000, transparent 75%);
+  mask-image: linear-gradient(to top, #000, transparent 75%);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ----- Lista dos caminhos ----- */
+
+.paths {
+  position: relative;
+  display: grid;
+  gap: 18px;
+  list-style: none;
+}
+
+.paths::before {
+  content: "";
+  position: absolute;
+  top: 28px;
+  bottom: 28px;
+  left: 27px;
+  width: 2px;
+  background: linear-gradient(180deg, #ef4444, #f59e0b, #10b981, #38bdf8, #8b5cf6);
+  opacity: 0.5;
+}
+
+.path {
+  position: relative;
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  align-items: start;
+  gap: 24px;
+}
+
+.path-number {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid var(--gold-color);
+  background: var(--bg-main-color);
+  font-family: var(--font-headings);
+  font-weight: 700;
+  color: var(--gold-color);
+}
+
+.path > div {
+  padding: 22px 26px;
+  background: var(--bg-cards);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-md);
+}
+
+/* ----- Espelho Heyoka ----- */
+
+.section-head--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.actions--center {
+  justify-content: center;
+}
+
+.mirror-section {
+  perspective: 1200px;
+}
+
+.mirror-card {
+  position: relative;
+  display: grid;
+  place-items: center;
+  max-width: 760px;
+  min-height: 260px;
+  margin-inline: auto;
+  padding: clamp(32px, 6vw, 64px);
+  text-align: center;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--gold-color);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.07), transparent 40%),
+    radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.14), transparent 65%),
+    var(--bg-cards);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5), inset 0 0 60px rgba(139, 92, 246, 0.08);
+}
+
+.js .mirror-card.is-visible {
+  transition: transform 0.3s ease-in, opacity 0.7s ease;
+}
+
+.js .mirror-card.is-flipping {
+  transform: rotateY(90deg);
+}
+
+.mirror-quote {
+  font-size: clamp(20px, 3vw, 28px);
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--text-primary-color);
+  text-wrap: balance;
+}
+
+.mirror-count {
+  position: absolute;
+  right: 22px;
+  bottom: 14px;
+  font-size: 13px;
+  color: var(--text-secondary-color);
+}
+
+@media (max-width: 600px) {
+  .heyoka-hero {
+    background:
+      linear-gradient(180deg, rgba(9, 13, 22, 0.88), rgba(9, 13, 22, 0.94)),
+      url(../assets/web/heyoka.jpg) center / cover no-repeat;
+  }
+
+  .paths::before {
+    left: 21px;
+  }
+
+  .path {
+    grid-template-columns: 44px 1fr;
+    gap: 14px;
+  }
+
+  .path-number {
+    width: 44px;
+    height: 44px;
+  }
+}

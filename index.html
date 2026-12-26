@@ -3,20 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PortalDespertAya</title>
+  <title>Portal DespertAya | Autoconhecimento e Desenvolvimento Humano</title>
+  <meta name="description" content="Portal DespertAya, de Diogo de Souza: autoconhecimento, desenvolvimento humano, o Portal Heyoka e os livros As Leis Sentimentais do Universo, O Despertar dos Empatas e Heyoka.">
+  <meta name="theme-color" content="#090d16">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Portal DespertAya">
+  <meta property="og:title" content="Portal DespertAya | Autoconhecimento e Desenvolvimento Humano">
+  <meta property="og:description" content="Um espaço de autoinvestigação, expansão da consciência e transformação interior.">
+  <link rel="icon" type="image/png" href="assets/web/favicon.png">
+  <link rel="apple-touch-icon" href="assets/web/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css/index.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css">
+  <script src="js/main.js" defer></script>
 </head>
-<body>
-  <nav>
+<body id="inicio">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <nav class="site-nav" aria-label="Principal">
     <div class="container">
-      <div class="brand">
-        <h1>DespertAya</h1>
-      </div>
-      <ul>
-        <li><a href="https://www.youtube.com/@despertaya" target="_blank">Canal DespertAya</a></li>
+      <a href="#inicio" class="brand">
+        <img src="assets/web/prisma-coracao.jpg" alt="" class="logo" width="40" height="40">
+        <span>DespertAya</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="menu" class="nav-links">
         <li><a href="#portal-heyoka">Portal Heyoka</a></li>
         <li><a href="#desenv-humano">Desenvolvimento Humano</a></li>
         <li class="dropdown">
@@ -24,112 +39,174 @@
           <ul class="submenu">
             <li><a href="#book1">As Leis Sentimentais do Universo</a></li>
             <li><a href="#book2">O Despertar dos Empatas</a></li>
-            <li><a href="#book3">O Xamã Heyoka</a></li>
+            <li><a href="#book3">Heyoka</a></li>
           </ul>
         </li>
-        <li><img src="assets/prisma-coracao.jpg" alt="logo" class="logo"></li>
+        <li><a href="https://www.youtube.com/@despertaya" target="_blank" rel="noopener">Canal DespertAya</a></li>
       </ul>
     </div>
   </nav>
-  <header>
+
+  <header class="hero">
     <div class="container">
-      <div class="header">
-        <div class="profile-pic">
-        <img src="assets/profilepic2.png" alt="profilepic">
-        </div>
-        <p class="about">Sou Diogo de Souza, fundador do DespertAya, criador de conteúdo, escritor e pesquisador do desenvolvimento humano, autoconhecimento e espiritualista universalista. Minha trajetória é dedicada à autoinvestigação, à expansão da consciência, à compreensão dos comportamentos humanos e às possibilidades de transformação interior. <br><br>
-        Acredito no conhecimento como ferramenta de expansão e evolução, na integração de diferentes saberes, experiências e perspectivas. Atualmente, também me dedico ao universo do auto desenvolvimento tecnológico e exploração de novas formas de transformar ideias em experiências e soluções digitais.</p>
+      <div class="profile-pic">
+        <img src="assets/web/perfil.jpg" alt="Retrato de Diogo de Souza" width="480" height="480">
       </div>
-      <ul>
-        <li>44 anos</li>
-        <li>Brasil</li>
-        <li>Espiritualista</li>
-      </ul>  
+      <div class="hero-text">
+        <span class="eyebrow">Portal DespertAya</span>
+        <h1>Diogo de Souza</h1>
+        <div class="about">
+          <p>Sou Diogo de Souza, fundador do DespertAya, criador de conteúdo, escritor e pesquisador do desenvolvimento humano, autoconhecimento e espiritualista universalista. Minha trajetória é dedicada à autoinvestigação, à expansão da consciência, à compreensão dos comportamentos humanos e às possibilidades de transformação interior.</p>
+          <p>Acredito no conhecimento como ferramenta de expansão e evolução, na integração de diferentes saberes, experiências e perspectivas. Atualmente, também me dedico ao universo do autodesenvolvimento tecnológico e à exploração de novas formas de transformar ideias em experiências e soluções digitais.</p>
+        </div>
+        <ul class="facts">
+          <li>44 anos</li>
+          <li>Brasil</li>
+          <li>Espiritualista</li>
+        </ul>
+        <div class="actions">
+          <a href="#livros" class="btn-primary">Conheça os livros</a>
+          <a href="https://www.youtube.com/@despertaya" target="_blank" rel="noopener" class="btn-ghost">Canal no YouTube</a>
+        </div>
+      </div>
     </div>
   </header>
-  <div class="divider"></div>
-  <main>  
-    <section id="portal-heyoka">
-      <div class="container">
-        <div class="hero-text">
-        <span>Auto Investigação & Consciência</span>
-        <h2>Portal Heyoka</h2>
-        <p>O Portal Heyoka é um espaço de reflexão, questionamento e desconstrução de padrões. Inspirado na figura do espelho espiritual, propõe inverter perspectivas, provocar a consciência e revelar contradições que muitas vezes passam despercebidas em nossa maneira de pensar, sentir e agir.<br><br> 
-        Com provocações inteligentes, reflexões profundas e uma dose de irreverência, convida cada pessoa a questionar suas próprias certezas, reconhecer suas sombras e enxergar a realidade por ângulos diferentes. Afinal, despertar também é ter coragem de olhar para aquilo que nem sempre queremos ver.</p>
-        <a href="#portal-heyoka" class="btn-primary">Caminhos de Heyoka</a>
-        </div>
-        <div class="hero-image">
-          <img src="assets/heyoka.jpg" alt="Fotografia Xamã Heyoka">
-        </div>
-      </div>
-    </section>
-    <div class="divider"></div>
-    <section id="desenv-humano">
-      <div class="container">
-        <div id="section-intro">
-          <div class="section-image">
-            <img src="assets/desenvolvimento-humano.png" alt="imagem de desenvolvimento humano">
+
+  <main id="conteudo">
+    <section id="portal-heyoka" class="section">
+      <div class="container split reveal">
+        <div class="split-text">
+          <span class="eyebrow">Autoinvestigação &amp; Consciência</span>
+          <h2>Portal Heyoka</h2>
+          <p>O Portal Heyoka é um espaço de reflexão, questionamento e desconstrução de padrões. Inspirado na figura do espelho espiritual, propõe inverter perspectivas, provocar a consciência e revelar contradições que muitas vezes passam despercebidas em nossa maneira de pensar, sentir e agir.</p>
+          <p>Com provocações inteligentes, reflexões profundas e uma dose de irreverência, convida cada pessoa a questionar suas próprias certezas, reconhecer suas sombras e enxergar a realidade por ângulos diferentes. Afinal, despertar também é ter coragem de olhar para aquilo que nem sempre queremos ver.</p>
+          <div class="actions">
+            <a href="heyoka/heyoka.html" class="btn-primary">Caminhos de Heyoka</a>
           </div>
-          <div class="section-text">
-            <span>Caminhos de Expansão</span>
-            <h2>Desenvolvimento Humano</h2>
-            <p>O DespertAya é um espaço dedicado ao desenvolvimento humano, ao autoconhecimento e à transformação integral do ser. Por meio de abordagens que trabalham a mente, as emoções, os padrões de comportamento, o equilíbrio energético, a consciência corporal e os processos de ressignificação interior, reúne diferentes conhecimentos e práticas voltados ao bem-estar e à expansão da consciência.<br><br> 
-            Essa proposta integra saberes e experiências de diferentes áreas, respeitando a individualidade de cada pessoa e oferecendo caminhos para o reconhecimento de potencialidades, a superação de limitações e a construção de uma relação mais consciente consigo mesmo e com a vida.</p>
-            <a href="#portal-heyoka" class="btn-primary">Caminhos da Investigação</a>
-          </div>     
         </div>
-        <div class="cards-grid">
+        <div class="split-media">
+          <img src="assets/web/heyoka.jpg" alt="Ilustração de um xamã Heyoka com pintura facial e cocar" width="1000" height="562" loading="lazy">
         </div>
       </div>
     </section>
+
     <div class="divider"></div>
-    <section id="livros">
+
+    <section id="desenv-humano" class="section">
       <div class="container">
+        <div class="split split--reverse reveal">
+          <div class="split-text">
+            <span class="eyebrow">Caminhos de Expansão</span>
+            <h2>Desenvolvimento Humano</h2>
+            <p>O DespertAya é um espaço dedicado ao desenvolvimento humano, ao autoconhecimento e à transformação integral do ser. Por meio de abordagens que trabalham a mente, as emoções, os padrões de comportamento, o equilíbrio energético, a consciência corporal e os processos de ressignificação interior, reúne diferentes conhecimentos e práticas voltados ao bem-estar e à expansão da consciência.</p>
+            <p>Essa proposta integra saberes e experiências de diferentes áreas, respeitando a individualidade de cada pessoa e oferecendo caminhos para o reconhecimento de potencialidades, a superação de limitações e a construção de uma relação mais consciente consigo mesmo e com a vida.</p>
+            <div class="actions">
+              <a href="#caminhos" class="btn-primary">Caminhos da Investigação</a>
+            </div>
+          </div>
+          <div class="split-media">
+            <img src="assets/web/desenvolvimento-humano.jpg" alt="Ilustração de figuras humanas em meditação cercadas de luz" width="1000" height="667" loading="lazy">
+          </div>
+        </div>
+
+        <!-- RASCUNHO: textos dos cartões escritos a partir do parágrafo acima; revisar com o Diogo -->
+        <ul id="caminhos" class="cards-grid">
+          <li class="card reveal">
+            <span class="card-number">I</span>
+            <h3>Mente</h3>
+            <p>Observar os próprios pensamentos e crenças para escolher, com mais clareza, no que acreditar.</p>
+          </li>
+          <li class="card reveal">
+            <span class="card-number">II</span>
+            <h3>Emoções</h3>
+            <p>Reconhecer, nomear e acolher o que se sente, em vez de apenas reagir.</p>
+          </li>
+          <li class="card reveal">
+            <span class="card-number">III</span>
+            <h3>Padrões de Comportamento</h3>
+            <p>Perceber as repetições que conduzem as escolhas e abrir espaço para novas respostas.</p>
+          </li>
+          <li class="card reveal">
+            <span class="card-number">IV</span>
+            <h3>Equilíbrio Energético</h3>
+            <p>Cuidar da própria vitalidade e do que se troca com pessoas e ambientes.</p>
+          </li>
+          <li class="card reveal">
+            <span class="card-number">V</span>
+            <h3>Consciência Corporal</h3>
+            <p>Escutar o corpo como parte do caminho: presença, respiração e movimento.</p>
+          </li>
+          <li class="card reveal">
+            <span class="card-number">VI</span>
+            <h3>Ressignificação Interior</h3>
+            <p>Dar novos sentidos às experiências vividas e seguir com mais leveza.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="livros" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Obras de Diogo de Souza</span>
+          <h2>Livros</h2>
+        </div>
         <ul class="book-list">
-          <li id="book1">
-            <img src="assets/livros/capa-livro1.png" alt="Capa do Livro As Leis Sentimentais do Universo">
+          <li id="book1" class="book reveal">
+            <img src="assets/web/livro-leis-sentimentais.jpg" alt="Capa do livro As Leis Sentimentais do Universo" width="640" height="1005" loading="lazy">
             <div class="book-info">
               <h3>As Leis Sentimentais do Universo</h3>
-              <p>Um convite à expansão da consciência e a uma profunda reflexão sobre a relação entre os sentimentos, a experiência humana e o Universo.<br><br>
-              "E se sentir não fosse apenas uma resposta ao que acontece conosco, mas uma força capaz de participar da construção da nossa realidade?"<br><br>
-              A partir de uma jornada de investigação interior e espiritual, o autor apresenta nove Leis Sentimentais que propõem uma nova perspectiva sobre a existência e nossa relação com as forças que atravessam a vida. Amor, Gratidão, Intuição e Astúcia são explorados como caminhos para desenvolver uma percepção mais consciente de nós mesmos e da realidade que construímos.<br><br>
-              Mais do que apresentar conceitos, a obra convida o leitor a deixar de ser um passageiro dos próprios sentimentos e assumir um papel mais consciente em sua jornada de transformação.</p>
-              <a href="https://loja.uiclap.com/titulo/ua196336" target="_blank" class="btn-primary">Adquira o seu!</a>
+              <p>Um convite à expansão da consciência e a uma profunda reflexão sobre a relação entre os sentimentos, a experiência humana e o Universo.</p>
+              <blockquote>E se sentir não fosse apenas uma resposta ao que acontece conosco, mas uma força capaz de participar da construção da nossa realidade?</blockquote>
+              <p>A partir de uma jornada de investigação interior e espiritual, o autor apresenta nove Leis Sentimentais que propõem uma nova perspectiva sobre a existência e nossa relação com as forças que atravessam a vida. Amor, Gratidão, Intuição e Astúcia são explorados como caminhos para desenvolver uma percepção mais consciente de nós mesmos e da realidade que construímos.</p>
+              <p>Mais do que apresentar conceitos, a obra convida o leitor a deixar de ser um passageiro dos próprios sentimentos e assumir um papel mais consciente em sua jornada de transformação.</p>
+              <div class="actions">
+                <a href="https://loja.uiclap.com/titulo/ua196336" target="_blank" rel="noopener" class="btn-primary">Adquira o seu!</a>
+              </div>
             </div>
           </li>
-          <li id="book2">
-            <img src="assets/livros/despertar-empatas.jpeg" alt="Capa do Livro O Despertar dos Empatas">
+          <li id="book2" class="book reveal">
+            <img src="assets/web/livro-despertar-empatas.jpg" alt="Capa do livro O Despertar dos Empatas" width="640" height="853" loading="lazy">
             <div class="book-info">
               <h3>O Despertar dos Empatas</h3>
-            <p>Sentir o mundo sem filtro costuma ser confundido com fraqueza — até o momento em que a exaustão exige clareza. O Despertar dos Empatas parte de uma investigação direta sobre o que acontece quando a percepção emocional, sensorial ou cognitiva opera acima da média e sem fronteiras bem definidas, transformando a escuta natural em sobrecarga silenciosa.<br><br>
-            Em vez de tratar a empatia como um rótulo genérico ou um dom romântico, examinamos como diferentes perfis empáticos percebem, absorvem, filtram ou transmutam aquilo que circula à sua volta. Ao longo da leitura, o foco recai sobre a diferença entre sentir pelo outro e perder a si mesmo no processo, propondo critérios práticos de autogestão emocional, leitura de padrões e ancoragem interna para que a sensibilidade deixe de ser dreno e passe a ser lucidez.<br>
-            <a href="https://loja.uiclap.com/titulo/ua196336" target="_blank" class="btn-primary">Adquira o seu!</a>
-            </div>      
+              <p>Sentir o mundo sem filtro costuma ser confundido com fraqueza — até o momento em que a exaustão exige clareza. O Despertar dos Empatas parte de uma investigação direta sobre o que acontece quando a percepção emocional, sensorial ou cognitiva opera acima da média e sem fronteiras bem definidas, transformando a escuta natural em sobrecarga silenciosa.</p>
+              <p>Em vez de tratar a empatia como um rótulo genérico ou um dom romântico, examinamos como diferentes perfis empáticos percebem, absorvem, filtram ou transmutam aquilo que circula à sua volta. Ao longo da leitura, o foco recai sobre a diferença entre sentir pelo outro e perder a si mesmo no processo, propondo critérios práticos de autogestão emocional, leitura de padrões e ancoragem interna para que a sensibilidade deixe de ser dreno e passe a ser lucidez.</p>
+              <div class="actions">
+                <!-- A CONFERIR: mesmo link do livro 1 no original; trocar pelo link deste livro -->
+                <a href="https://loja.uiclap.com/titulo/ua196336" target="_blank" rel="noopener" class="btn-primary">Adquira o seu!</a>
+              </div>
+            </div>
           </li>
-          <li id="book3">
-            <img src="assets/livros/heyokajpeg.jpeg" alt="Capa do Heyoka">
+          <li id="book3" class="book reveal">
+            <img src="assets/web/livro-heyoka.jpg" alt="Capa do livro Heyoka" width="640" height="853" loading="lazy">
             <div class="book-info">
-              <h3>Heyoka: A Quebra dos Padrões</h3>
-            <p>Um convite à expansão da consciência e a uma profunda reflexão sobre a relação entre os sentimentos, a experiência humana e o Universo.<br><br>
-            "E se sentir não fosse apenas uma resposta ao que acontece conosco, mas uma força capaz de participar da construção da nossa realidade?"<br><br>
-            A partir de uma jornada de investigação interior e espiritual, o autor apresenta nove Leis Sentimentais que propõem uma nova perspectiva sobre a existência e nossa relação com as forças que atravessam a vida. Amor, Gratidão, Intuição e Astúcia são explorados como caminhos para desenvolver uma percepção mais consciente de nós mesmos e da realidade que construímos.<br><br>
-            Mais do que apresentar conceitos, a obra convida o leitor a deixar de ser um passageiro dos próprios sentimentos e assumir um papel mais consciente em sua jornada de transformação.</p>
-            <a href="https://loja.uiclap.com/titulo/ua196336" target="_blank" class="btn-primary">Adquira o seu!</a>
+              <h3>Heyoka</h3>
+              <p class="book-subtitle">O avesso da alma, o paradoxo sagrado e o reflexo que cura</p>
+              <!-- RASCUNHO: o original repetia a descrição do livro 1; texto provisório a partir da capa e do Portal Heyoka -->
+              <p>Inspirado na figura do Heyoka, o espelho espiritual que caminha ao contrário, este livro convida o leitor a olhar para o próprio avesso: as certezas nunca questionadas, as sombras evitadas e as contradições que passam despercebidas no dia a dia.</p>
+              <p>Entre o paradoxo e a irreverência, a obra propõe inverter perspectivas para enxergar a realidade por outros ângulos — e descobrir que o reflexo que incomoda também pode ser o reflexo que cura.</p>
+              <div class="actions">
+                <!-- A CONFERIR: mesmo link do livro 1 no original; trocar pelo link deste livro -->
+                <a href="https://loja.uiclap.com/titulo/ua196336" target="_blank" rel="noopener" class="btn-primary">Adquira o seu!</a>
+                <a href="heyoka/heyoka.html" class="btn-ghost">Caminhos de Heyoka</a>
+              </div>
             </div>
           </li>
         </ul>
       </div>
     </section>
   </main>
+
   <footer>
     <div class="container">
-      <div class="footer">
-        <p>2026 DespertAya &copy; Todos os direitos reservados.</p>
-      </div>
+      <p>2026 DespertAya &copy; Todos os direitos reservados.</p>
       <ul>
-        <li><a href="https://www.youtube.com/@despertaya" target="_blank">Canal DespertAya</a></li>
-        <li><a href="https://loja.uiclap.com/titulo/ua196336" target="_blank">Livros</a></li>
-        <li><a href="#">Início</a></li>
+        <li><a href="https://www.youtube.com/@despertaya" target="_blank" rel="noopener">Canal DespertAya</a></li>
+        <li><a href="heyoka/heyoka.html">Caminhos de Heyoka</a></li>
+        <li><a href="#livros">Livros</a></li>
+        <li><a href="#inicio">Início</a></li>
       </ul>
     </div>
   </footer>
