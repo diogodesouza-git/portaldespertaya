@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TITULO}} | Portal DespertAya</title>
+  <meta name="description" content="{{DESCRICAO}}">
+  <meta name="theme-color" content="#090d16">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Portal DespertAya">
+  <meta property="og:title" content="{{TITULO}} | Portal DespertAya">
+  <meta property="og:description" content="{{DESCRICAO}}">
+  <link rel="icon" type="image/png" href="../../assets/web/favicon.png">
+  <link rel="apple-touch-icon" href="../../assets/web/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/index.css">
+  <link rel="stylesheet" href="../../css/blog.css">
+  <script src="../../js/main.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <nav class="site-nav" aria-label="Principal">
+    <div class="container">
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/web/prisma-coracao.jpg" alt="" class="logo" width="40" height="40">
+        <span>DespertAya</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="menu" class="nav-links">
+        <li><a href="../../heyoka/heyoka.html">Caminhos de Heyoka</a></li>
+        <li><a href="../../index.html#desenv-humano">Desenvolvimento Humano</a></li>
+        <li class="dropdown">
+          <a href="../../index.html#livros">Livros</a>
+          <ul class="submenu">
+            <li><a href="../../index.html#book1">As Leis Sentimentais do Universo</a></li>
+            <li><a href="../../index.html#book2">O Despertar dos Empatas</a></li>
+            <li><a href="../../index.html#book3">Heyoka</a></li>
+          </ul>
+        </li>
+        <li><a href="../index.html">Blog</a></li>
+        <li><a href="https://www.youtube.com/@despertaya" target="_blank" rel="noopener">Canal DespertAya</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="conteudo">
+    <article class="section post">
+      <header class="post-head">
+        <span class="eyebrow">{{TEMA}}</span>
+        <h1>{{TITULO}}</h1>
+        <p class="post-meta">Portal DespertAya · <time datetime="{{DATA_ISO}}">{{DATA_POR_EXTENSO}}</time></p>
+      </header>
+      <div class="post-body">
+{{TEXTO}}
+      </div>
+      <aside class="post-question" aria-label="Pergunta para autoinvestigação">
+        <span class="eyebrow">Para investigar em si</span>
+        <p>{{PERGUNTA}}</p>
+      </aside>
+      <div class="actions">
+        <a href="../index.html" class="btn-ghost">Todas as reflexões</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>2026 DespertAya &copy; Todos os direitos reservados.</p>
+      <ul>
+        <li><a href="https://www.youtube.com/@despertaya" target="_blank" rel="noopener">Canal DespertAya</a></li>
+        <li><a href="../index.html">Blog</a></li>
+        <li><a href="../../index.html#livros">Livros</a></li>
+        <li><a href="../../index.html">Início</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

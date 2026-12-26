@@ -10,10 +10,17 @@ Site do DespertAya, de Diogo de Souza: autoconhecimento, desenvolvimento humano,
 |---|---|
 | `index.html` | Página inicial: apresentação, Portal Heyoka, Desenvolvimento Humano e Livros |
 | `heyoka/heyoka.html` | Página Caminhos de Heyoka, com o Espelho Heyoka interativo |
+| `blog/index.html` | Lista de posts do blog |
+| `blog/posts/` | Um arquivo por post |
+| `blog/_modelo.html` e `blog/_instrucoes.md` | Modelo de post e regras seguidas pelo agendado diário |
 | `css/` | Estilos, um arquivo por parte da página (`index.css` importa todos) |
 | `js/main.js` | Menu do celular, entrada suave das seções e Espelho Heyoka |
 | `assets/web/` | Imagens leves, usadas pelo site |
 | `assets/` (demais) | Imagens originais, em alta resolução |
+
+## Blog diário
+
+Um agendado do Claude Code escreve e publica um post por dia, por volta das 8h de Brasília, no branch `opoderdoclaudecode`. Para mudar temas ou tom, edite `blog/_instrucoes.md`. Para pausar ou rodar na hora, use `claude.ai/code/routines`. Para tirar um post do ar, apague o arquivo dele e o cartão em `blog/index.html`.
 
 ## Como ver
 
