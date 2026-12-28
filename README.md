@@ -20,7 +20,7 @@ Site do DespertAya, de Diogo de Souza: autoconhecimento, desenvolvimento humano,
 
 ## Blog diário
 
-Um agendado do Claude Code escreve e publica um post por dia, por volta das 8h de Brasília, no branch `opoderdoclaudecode`. Para mudar temas ou tom, edite `blog/_instrucoes.md`. Para pausar ou rodar na hora, use `claude.ai/code/routines`. Para tirar um post do ar, apague o arquivo dele e o cartão em `blog/index.html`.
+Um agendado do Claude Code escreve e publica um post por dia, por volta das 8h de Brasília, no branch `master`. Para mudar temas ou tom, edite `blog/_instrucoes.md`. Para pausar ou rodar na hora, use `claude.ai/code/routines`. Para tirar um post do ar, apague o arquivo dele e o cartão em `blog/index.html`.
 
 ## Como ver
 

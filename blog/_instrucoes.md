@@ -1,10 +1,10 @@
 # Como publicar o post do dia
 
-Estas regras são seguidas pelo agendado diário do Claude Code. O branch publicado no site é `opoderdoclaudecode`.
+Estas regras são seguidas pelo agendado diário do Claude Code. O branch publicado no site é `master`.
 
 ## 1. Preparar
 
-1. Trabalhe no branch `opoderdoclaudecode`, atualizado com o `origin`.
+1. Trabalhe no branch `master`, atualizado com o `origin`.
 2. Descubra a data de hoje em Brasília: `TZ=America/Sao_Paulo date +%F`.
 3. Se já existir `blog/posts/<data de hoje>-*.html`, **encerre sem mudar nada**. É um post por dia.
 
@@ -56,5 +56,5 @@ Leia os títulos e resumos já publicados, e por inteiro os últimos posts do me
 
 1. Confirme que não sobrou `{{` no post, que o link do cartão aponta para o arquivo criado e que o marcador continua na lista.
 2. Confirme com `git status` que só mudaram o novo arquivo em `blog/posts/` e `blog/index.html`. Não altere mais nada.
-3. Faça um commit `blog: TÍTULO` e envie com `git push origin HEAD:opoderdoclaudecode`. Nunca use push forçado e não abra pull request.
-4. Se o push falhar, atualize com `git pull --rebase origin opoderdoclaudecode`, confira de novo a regra de um post por dia e tente mais uma vez. Se falhar outra vez, pare e relate o erro.
+3. Faça um commit `blog: TÍTULO` e envie com `git push origin HEAD:master`. Nunca use push forçado e não abra pull request.
+4. Se o push falhar, atualize com `git pull --rebase origin master`, confira de novo a regra de um post por dia e tente mais uma vez. Se falhar outra vez, pare e relate o erro.
